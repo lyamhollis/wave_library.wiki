@@ -8,6 +8,8 @@ All geometries consist of a cylindrical insert embedded in the centre of an 100 
 
 ![](https://github.com/lyamhollis/geometry/blob/master/insert_model.jpg)
 
+_Figure 1: Illustration of the geometry used for these simulations_
+
 ***
 ## Material Properties
 The shear modulus of the background has been fixed at 3kPa for all simulations. Meanwhile the shear modulus of the insert has been varied from 4-9kPa. Viscoelastic properties have been defined under the Kelvin-Voigt model of viscoelasticity of 1Pas and the density throughout the model is 1000kg/m<sup>3</sup>.
