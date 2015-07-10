@@ -13,3 +13,8 @@ All geometries consist of a cylindrical insert embedded in the centre of an 100 
 The shear modulus of the background has been fixed at 3kPa for all simulations. Meanwhile the shear modulus of the insert has been varied from 4-9kPa. Viscoelastic properties have been defined under the Kelvin-Voigt model of viscoelasticity of 1Pas and the density throughout the model is 1000kg/m<sup>3</sup>.
 
 ***
+## Data
+Displacement data has been taken from 8 time points from 5 central _yz_-planes 1mm apart with a pixel size in each plane of 1 x 1mm<sup>3</sup>. The data has been uploaded in .mat files. Each file contains three 4-D arrays called wx,wy and wz corresponding to displacements in the _x,y_ and _z_ directions respectively. The four dimensions correspond to _x,y,z,t_ meaning that the size of each array is 80 x 80 x 5 x 8.
+***
+ 
+
