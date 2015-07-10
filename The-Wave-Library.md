@@ -18,7 +18,9 @@ Displacement data has been taken from 8 time points from 5 central _yz_-planes 1
 ***
  
 ![Complex wave image showing displacements in the _z_-direction. The insert in this example has a radius of 10mm, a length of 100mm and a prescribed shear modulus of 9kPa.](https://github.com/lyamhollis/geometry/blob/master/cwz.jpg)
+
 _Figure 2: Complex wave image showing displacements in the z-direction. The insert in this example has a radius of 10mm, a length of 100mm and a prescribed shear modulus of 9kPa._
 
 ![Corresponding elastogram for the example wave shown above. Inversion performed using the 3-D direct inversion algorithm.](https://github.com/lyamhollis/geometry/blob/master/elastogram_3d_unfiltered.jpg)
+
 _Figure 3: Corresponding elastogram for the example wave shown above. Inversion performed using the 3-D direct inversion algorithm._
